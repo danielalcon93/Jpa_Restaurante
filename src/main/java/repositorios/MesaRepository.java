@@ -36,5 +36,4 @@ public class MesaRepository extends JpaRepository<Mesa, Long> {
     }
 
 
-
 }

@@ -10,5 +10,6 @@ public interface Repository<T, ID> {
     List<T> findAll();
     void update(T entidad);
     void delete(ID id);
+
 }
 
