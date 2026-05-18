@@ -1,4 +1,4 @@
-package util;
+package Util;
 
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityManagerFactory;
