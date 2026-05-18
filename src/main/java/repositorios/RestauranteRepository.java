@@ -9,4 +9,5 @@ public class RestauranteRepository extends JpaRepository<Restaurante, Long> {
         super(Restaurante.class);
     }
 
+
 }

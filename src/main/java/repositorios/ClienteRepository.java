@@ -32,5 +32,4 @@ public class ClienteRepository extends JpaRepository <Cliente, Long> {
     }
 
 
-
 }

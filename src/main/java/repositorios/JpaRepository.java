@@ -102,5 +102,4 @@ public abstract class JpaRepository<T, ID> implements Repository<T, ID> {
     }
 
 
-
 }

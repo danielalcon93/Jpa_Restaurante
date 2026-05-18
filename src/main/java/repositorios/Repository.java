@@ -11,5 +11,6 @@ public interface Repository<T, ID> {
     void update(T entidad);
     void delete(ID id);
 
+
 }
 
